@@ -1,0 +1,7 @@
+# discord.py-self MCP server, pinned to the exact upstream commit that was
+# installed and verified in Muse's VM (v1.8.1). PyPI only carries 1.4.0.
+git+https://github.com/Microck/discord.py-self-mcp.git@625c40df34c42384bdff9b7355fcfef585288768
+# Gateway deps (also pulled in by the MCP package, listed for clarity)
+httpx
+starlette
+uvicorn

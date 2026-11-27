@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: discord-selfbot-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      # The OWNER fills both values in the Render dashboard.
+      # sync: false = Render never stores them in this repo/blueprint.
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: MCP_ACCESS_KEY
+        sync: false
